@@ -1,0 +1,15 @@
+# SDE RC6: Reproducible interactive numerical discovery
+
+Private technical report draft — 15 December 2026. Not peer reviewed.
+
+## Scope and related work
+SDE is a dependency-free Python prototype for interactive closed-family equation recovery and physical parameter estimation. It is not the first scientific discovery environment. DiscoveryWorld supports full discovery cycles in simulated worlds (Jansen et al., 2024, https://arxiv.org/abs/2406.06769). Science-Gym combines experimental design and equation discovery (https://doi.org/10.1007/s10994-025-06914-x); that paper also describes BoxingGym's probabilistic experimental design. SRBench compares symbolic regression methods (https://cavalab.org/srbench/). LLM-SRBench addresses memorization in equation discovery (https://proceedings.mlr.press/v267/shojaee25a.html). These overlap substantially; no claim of priority or superiority is supported. No external framework was executed in this study.
+
+## Internal ablation
+Run `python -m benchmarks.run_rc6` from the repository root. Four agents share 300 seeds at each of three noise levels (3,600 runs, not independent worlds). Baseline uses fixed design and validation-based selection; fixed_assessment uses the same design and RC2 assessment; adaptive_full uses RC2 design and assessment with early stopping disabled (space filling after a would-be stop); adaptive is unmodified RC2. Success is inherited RMSE <= max(1e-6, 2*noise), measured at 64 held-out points. This threshold varies by noise; compare RMSE within conditions. At noise 0.1 mean RMSE is 0.07496, 0.04309, 0.04225, 0.04225 respectively. At 0.3 it is 0.23811, 0.13199, 0.13166, 0.13166. Most improvement comes from assessment rather than adaptive sampling. Noiseless early stopping reduces mean experiments from 12 to 8.74 with 300/300 successful predictions. Results are descriptive, not significance tests; no external LLM used.
+
+## Contamination
+The original seed namespace split has 251 exact family/coefficient keys shared between train and test (1,000 episodes each); 667 test episodes match a training law. `sde.splits.disjoint_splits` creates 300 unique keys per split with no overlap, tested across all three groups. This is exact identity only, not semantic equivalence, family-level novelty or proof against memorization. Rejection sampling changes the task distribution. The exported seed manifest is public-to-the-researcher and must not be used as a secret evaluation set. Physical domains not covered.
+
+## Limitations and next experiments
+No real-model testing, training improvement, independent security audit, patent search, or cross-framework performance comparison. Run real models on fresh private splits; compare matched pre/post training and a control group; report failure rates and uncertainty. Historical RC4 CLI did not use RC5 hardened evaluator; V1.0 fixes this. Do not run untrusted Python in the evaluator process. All results are simulated, not new physical laws. No licence or publication approval assumed.

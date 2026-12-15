@@ -1,0 +1,3 @@
+# RC3 preliminary validation
+
+31 unit tests passed, including 21 inherited tests. 1,200 physical episodes (4 domains × 3 noise settings × 100 seeds) passed the noise-dependent prediction threshold. Mean relative RMSE at log-noise 0.1: mechanics 2.012%, thermodynamics 1.998%, orbital 1.912%, kinetics 1.184%. The analytic reference solver knows the governing equation; this benchmark tests simulation and parameter recovery, not autonomous scientific discovery. Noiseless recovery uses one observation; noisy recovery uses twelve. No comparison with external models or real laboratory measurements has been performed. See benchmarks/rc3.json and physical_experiences.jsonl for results.

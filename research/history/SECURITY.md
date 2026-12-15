@@ -1,0 +1,2 @@
+# Security scope
+SDE is a trusted research evaluator, not a sandbox. Never execute untrusted Python transports in its process. Use private seeds for evaluation; bundled datasets and seed manifests are public examples, not secret holdouts. Use trusted HTTPS endpoints or loopback HTTP. Model responses are data, not executable code. Report issues privately to the repository owner once a contact is established. No independent security audit has been performed.

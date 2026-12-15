@@ -1,0 +1,3 @@
+# Release preparation
+
+Version 1.0.0 is prepared for owner review, not yet publicly released. Apache-2.0 documentation is prepared per the creator's licence selection. Before publishing, review the staged files for secrets, personal paths, third-party material and dataset/model redistribution rights. Enable private vulnerability reporting and verify the repository identity. Preserve the hardened archive privately. Publish only after explicit owner approval. Public disclosure may affect patent rights; obtain specialist advice first if patent protection is intended. A public release is not a guarantee of freedom to operate or protection against future patent claims.

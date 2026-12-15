@@ -1,0 +1,27 @@
+{
+  "math": {
+    "episodes": 40,
+    "submitted": 40,
+    "success": 38
+  },
+  "mechanics": {
+    "episodes": 40,
+    "submitted": 40,
+    "success": 40
+  },
+  "thermodynamics": {
+    "episodes": 40,
+    "submitted": 40,
+    "success": 40
+  },
+  "orbital": {
+    "episodes": 40,
+    "submitted": 40,
+    "success": 40
+  },
+  "kinetics": {
+    "episodes": 40,
+    "submitted": 40,
+    "success": 40
+  }
+}

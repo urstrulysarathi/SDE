@@ -1,0 +1,122 @@
+{
+  "comparison": [
+    {
+      "noise": 0,
+      "agent": "baseline",
+      "episodes": 300,
+      "success": 300,
+      "family": 300,
+      "mean_rmse": 1.1348440153875415e-15,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0,
+      "agent": "fixed_assessment",
+      "episodes": 300,
+      "success": 300,
+      "family": 300,
+      "mean_rmse": 1.1348440153875415e-15,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0,
+      "agent": "adaptive_full",
+      "episodes": 300,
+      "success": 300,
+      "family": 300,
+      "mean_rmse": 1.5590322140495585e-15,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0,
+      "agent": "adaptive",
+      "episodes": 300,
+      "success": 300,
+      "family": 300,
+      "mean_rmse": 1.321785736069907e-15,
+      "mean_experiments": 8.74
+    },
+    {
+      "noise": 0.1,
+      "agent": "baseline",
+      "episodes": 300,
+      "success": 282,
+      "family": 199,
+      "mean_rmse": 0.07495588169613378,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.1,
+      "agent": "fixed_assessment",
+      "episodes": 300,
+      "success": 300,
+      "family": 276,
+      "mean_rmse": 0.04308826037833652,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.1,
+      "agent": "adaptive_full",
+      "episodes": 300,
+      "success": 300,
+      "family": 289,
+      "mean_rmse": 0.042254725894660894,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.1,
+      "agent": "adaptive",
+      "episodes": 300,
+      "success": 300,
+      "family": 289,
+      "mean_rmse": 0.042254725894660894,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.3,
+      "agent": "baseline",
+      "episodes": 300,
+      "success": 276,
+      "family": 155,
+      "mean_rmse": 0.23811295523934528,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.3,
+      "agent": "fixed_assessment",
+      "episodes": 300,
+      "success": 300,
+      "family": 267,
+      "mean_rmse": 0.1319925087010526,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.3,
+      "agent": "adaptive_full",
+      "episodes": 300,
+      "success": 300,
+      "family": 274,
+      "mean_rmse": 0.13166083681641458,
+      "mean_experiments": 12
+    },
+    {
+      "noise": 0.3,
+      "agent": "adaptive",
+      "episodes": 300,
+      "success": 300,
+      "family": 274,
+      "mean_rmse": 0.13166083681641458,
+      "mean_experiments": 12
+    }
+  ],
+  "contamination": {
+    "count_per_split": 1000,
+    "unique": {
+      "train": 509,
+      "validation": 510,
+      "test": 505
+    },
+    "shared_train_test_laws": 251,
+    "test_episodes_seen_in_train": 667
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "math": {
+    "episodes": 100,
+    "submitted": 100,
+    "success": 94
+  },
+  "mechanics": {
+    "episodes": 100,
+    "submitted": 100,
+    "success": 100
+  },
+  "thermodynamics": {
+    "episodes": 100,
+    "submitted": 100,
+    "success": 100
+  },
+  "orbital": {
+    "episodes": 100,
+    "submitted": 100,
+    "success": 100
+  },
+  "kinetics": {
+    "episodes": 100,
+    "submitted": 100,
+    "success": 100
+  },
+  "seed_overlap": []
+}

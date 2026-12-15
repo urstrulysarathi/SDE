@@ -1,0 +1,3 @@
+# RC2 preliminary benchmark
+
+Paired seeds 1000–1199, 200 worlds per noise level per policy. All 21 unit tests passed. RC2 achieved 200/200 prediction successes at each noise level, compared with 200/189/184 for RC1. Family matches: RC2 200/180/184 vs RC1 200/137/106. Mean experiments: 8.34/12/12 vs 12/12/12. Mean RMSE at noise 0.1: 0.04097 vs 0.06817; at 0.3: 0.12499 vs 0.22871. See rc2.json for full precision. These are preliminary synthetic results within known candidate families. Noisy success threshold increases with noise. The policy changes both model selection and experiment selection; no ablation establishes their separate effects. No external AI or training benefit tested. No novelty claim.

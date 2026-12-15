@@ -1,0 +1,9 @@
+{
+  "episodes": 200,
+  "seed_start": 1000,
+  "noise": 0,
+  "success_rate": 1,
+  "family_accuracy": 1,
+  "mean_rmse": 1.0503511967763635e-15,
+  "mean_experiments": 12
+}

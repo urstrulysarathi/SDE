@@ -1,0 +1,56 @@
+[
+  {
+    "noise": 0,
+    "agent": "baseline",
+    "episodes": 200,
+    "success": 200,
+    "family": 200,
+    "mean_experiments": 12,
+    "mean_rmse": 1.0503511967763635e-15
+  },
+  {
+    "noise": 0,
+    "agent": "adaptive",
+    "episodes": 200,
+    "success": 200,
+    "family": 200,
+    "mean_experiments": 8.34,
+    "mean_rmse": 1.3166037053349052e-15
+  },
+  {
+    "noise": 0.1,
+    "agent": "baseline",
+    "episodes": 200,
+    "success": 189,
+    "family": 137,
+    "mean_experiments": 12,
+    "mean_rmse": 0.06816546574670318
+  },
+  {
+    "noise": 0.1,
+    "agent": "adaptive",
+    "episodes": 200,
+    "success": 200,
+    "family": 180,
+    "mean_experiments": 12,
+    "mean_rmse": 0.040969990398329194
+  },
+  {
+    "noise": 0.3,
+    "agent": "baseline",
+    "episodes": 200,
+    "success": 184,
+    "family": 106,
+    "mean_experiments": 12,
+    "mean_rmse": 0.22871054566758134
+  },
+  {
+    "noise": 0.3,
+    "agent": "adaptive",
+    "episodes": 200,
+    "success": 200,
+    "family": 184,
+    "mean_experiments": 12,
+    "mean_rmse": 0.12499458021010508
+  }
+]

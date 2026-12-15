@@ -1,0 +1,98 @@
+[
+  {
+    "domain": "mechanics",
+    "noise": 0.0,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 5.070697158454734e-17,
+    "mean_experiments": 1
+  },
+  {
+    "domain": "mechanics",
+    "noise": 0.05,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.010120413808086606,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "mechanics",
+    "noise": 0.1,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.020122135055430385,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "thermodynamics",
+    "noise": 0.0,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 2.9521626014445895e-16,
+    "mean_experiments": 1
+  },
+  {
+    "domain": "thermodynamics",
+    "noise": 0.05,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.010101498045462677,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "thermodynamics",
+    "noise": 0.1,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.019976663370220853,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "orbital",
+    "noise": 0.0,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 9.50827033453264e-16,
+    "mean_experiments": 1
+  },
+  {
+    "domain": "orbital",
+    "noise": 0.05,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.009918815912441478,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "orbital",
+    "noise": 0.1,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.01911852728345562,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "kinetics",
+    "noise": 0.0,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 7.650463600416389e-17,
+    "mean_experiments": 1
+  },
+  {
+    "domain": "kinetics",
+    "noise": 0.05,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.005980870614915758,
+    "mean_experiments": 12
+  },
+  {
+    "domain": "kinetics",
+    "noise": 0.1,
+    "episodes": 100,
+    "successes": 100,
+    "mean_relative_rmse": 0.01184481221146466,
+    "mean_experiments": 12
+  }
+]
