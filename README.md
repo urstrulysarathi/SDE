@@ -2,6 +2,12 @@
 
 Version 1.0.0 · Experimental research software · Creator: Sarathi Thangarasu
 
+[![CI](https://github.com/urstrulysarathi/SDE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/urstrulysarathi/SDE/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/Python-3.10--3.14-blue)
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/urstrulysarathi/SDE)](https://github.com/urstrulysarathi/SDE/releases)
+
+
 SDE is model-independent Python infrastructure for budget-limited experimentation, hypothesis revision, mathematical verification and scientific experience generation in synthetic environments. The core uses the Python standard library; optional neural training uses PyTorch and NumPy.
 
 ## Quick start
